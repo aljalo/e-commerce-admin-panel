@@ -1,0 +1,33 @@
+name: e_commerce_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  cupertino_icons: ^1.0.8
+  dropdown_button2: ^2.3.9
+  fl_chart: ^1.1.0
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.2.1
+  gap: ^3.0.1
+  get: ^4.7.2
+  google_fonts: ^6.3.1
+  image_picker: ^1.2.0
+  image_picker_for_web: ^3.1.0
+  intl: ^0.20.2
+  provider: ^6.1.5+1
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
